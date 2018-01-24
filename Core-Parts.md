@@ -8,12 +8,12 @@
 * **Number** insertR
 
 ### CubeSize
-* **Number** size [ _40_ ]
-* **Number** d [ _7_ ]
-* **Number** faceGap [ _0.4_ ]
-* **Screw** screw [ defaultScrew ]
-* **Number** fullSize [ _= size + 4*d_ ]
-* **Number** faceSize [ _= size + 2*d_ ]
+* **Number** size
+* **Number** d
+* **Number** faceGap
+* **Screw** screw
+* **Number** fullSize = size + 4*d
+* **Number** faceSize = size + 2*d
 
 # Constants
 
