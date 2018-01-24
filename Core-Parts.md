@@ -19,12 +19,15 @@
 
 ```js
 defaultScrew	= Screw( screwR = 1.75, capR = 3, capH = 2.5, insertH = 5, insertR = 2 )
+```
+
+```js
 defaultCubeSize	= CubeSize( size = 40, d = 7, faceGap = 0.4, screw = defaultScrew )
 ```
 
 # Parts
 
-## uFace
+### uFace
 <table>
 <tr>
 	<td> [[/images/parts/uFace.png|uFace|width=300px]] </td>
@@ -34,7 +37,7 @@ defaultCubeSize	= CubeSize( size = 40, d = 7, faceGap = 0.4, screw = defaultScre
 </tr>
 </table>
 
-## uCube
+### uCube
 <table>
 <tr>
 	<td> [[/images/parts/uCube.png|uFace|width=300px]] </td>
