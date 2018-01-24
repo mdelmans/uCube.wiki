@@ -4,6 +4,12 @@
 * ***String*** shape ["circle", "square"]
 * ***Vector[2]*** size 
 
+# Constants
+
+```js
+defaultAperture = Aperture( shape="circle", size = [10, 10] );
+```
+
 # Parts
 
 ### uApertureFaceP
