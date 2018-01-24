@@ -27,7 +27,7 @@ defaultCubeSize	= CubeSize( size = 40, d = 7, faceGap = 0.4, screw = defaultScre
 ## uFace
 <table>
 <tr>
-	<td> [[/images/parts/uFace.png|uFace|width=500px]] </td>
+	<td> [[/images/parts/uFace.png|uFace|width=300px]] </td>
 	<td><ul>
 		<li> <b>CubeSize</b> cubeSize  <i>[ defaultCubeSize ]</i> </li>
 	</ul></td>
@@ -37,7 +37,7 @@ defaultCubeSize	= CubeSize( size = 40, d = 7, faceGap = 0.4, screw = defaultScre
 ## uCube
 <table>
 <tr>
-	<td> [[/images/parts/uCube.png|uFace|width=500px]] </td>
+	<td> [[/images/parts/uCube.png|uFace|width=300px]] </td>
 	<td><ul>
 		<li> <b>CubeSize</b> cubeSize  <i>[ defaultCubeSize ]</i> </li>
 	</ul></td>
