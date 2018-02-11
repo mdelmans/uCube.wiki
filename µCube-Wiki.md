@@ -1,6 +1,4 @@
-# µCube Wiki
-
-Wellcome to the µCube Wiki.
+## Wellcome to the µCube Wiki.
 
 * Parts Library
     - [[Core Parts|Core-Parts]]
